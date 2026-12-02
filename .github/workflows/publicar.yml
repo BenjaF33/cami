@@ -1,0 +1,28 @@
+name: Publicar página
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - name: Descargar archivos
+        uses: actions/checkout@v6
+      - name: Preparar Pages
+        uses: actions/configure-pages@v5
+      - name: Subir página
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+      - name: Publicar
+        uses: actions/deploy-pages@v4  
