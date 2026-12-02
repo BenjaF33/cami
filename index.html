@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f4">
+  <meta name="description" content="Una pequeña sorpresa hecha con mucho cariño.">
+  <title>Una sorpresa para ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Volver al inicio">
+        <span class="brand-heart" aria-hidden="true">♥</span>
+        <span>para ti, con cariño</span>
+      </a>
+      <div class="progress-area">
+        <span id="step-label" class="step-label" aria-live="polite">01 / 05</span>
+        <div class="progress-track" role="progressbar" aria-label="Progreso de la presentación" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1">
+          <span id="progress-fill"></span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="slide active" id="slide-1" aria-labelledby="welcome-title" aria-hidden="false">
+        <div class="welcome-layout">
+          <div class="welcome-copy">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> algo especial para ti</p>
+            <h1 id="welcome-title">Preparé una <span>sorpresa</span> para ti</h1>
+            <p class="intro">No hace falta una fecha especial para decirte cuánto me alegra que estés en mi vida. Hice este pequeño rincón pensando en nosotros.</p>
+            <button class="button button-primary welcome-next" type="button" data-next>Descubrir la sorpresa <span aria-hidden="true">→</span></button>
+            <p class="small-note"><span aria-hidden="true">♡</span> Unas cuantas pantallas, muchos sentimientos.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-2" aria-labelledby="memories-title" aria-hidden="true">
+        <div class="section-heading">
+          <p class="eyebrow"><span aria-hidden="true">01</span> nuestros momentos</p>
+          <h2 id="memories-title">Pequeños recuerdos,<br><span>grandes sonrisas</span></h2>
+          <p class="section-description">Aquí guardé tres recuerdos que siempre me sacan una sonrisa.</p>
+        </div>
+        <div class="memory-grid" id="memory-grid" aria-live="polite">
+          <article class="memory-card memory-first-photo"><div class="memory-image"><button class="photo-open" type="button" aria-label="Ampliar foto: un recuerdo juntos"><img src="images/recuerdo-1.jpeg" alt="Un recuerdo juntos durante un viaje"></button></div><p>Un recuerdo juntos</p></article>
+          <article class="memory-card"><div class="memory-image"><button class="photo-open" type="button" aria-label="Ampliar foto: un momento divertido"><img src="images/recuerdo-2.jpeg" alt="Un momento divertido en casa"></button></div><p>Un momento divertido</p></article>
+          <article class="memory-card"><div class="memory-image"><button class="photo-open" type="button" aria-label="Ampliar foto: un viaje para recordar"><img src="images/recuerdo-3.jpeg" alt="Un recuerdo juntos en el autobús"></button></div><p>Un viaje para recordar</p></article>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-3" aria-labelledby="music-title" aria-hidden="true">
+        <div class="music-layout">
+          <div class="music-copy">
+            <p class="eyebrow"><span aria-hidden="true">02</span> nuestra banda sonora</p>
+            <h2 id="music-title">Hay canciones que<br><span>me recuerdan a ti</span></h2>
+            <p class="section-description">Dejé aquí una canción de Morat que me recuerda a ti. Pulsa reproducir para escucharla.</p>
+          </div>
+          <div class="playlist-card">
+            <div class="playlist-top"><span class="music-icon" aria-hidden="true">♫</span><div><h3>Nuestra playlist</h3><p id="song-count">Una canción destacada para ti</p></div></div>
+            <div class="song-list" id="song-list" aria-live="polite">
+              <div class="song-item featured-song">
+                <span class="song-title">A dónde vamos · Morat</span>
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/TYrcdhots80"
+                  title="Morat - A Dónde Vamos (Video Oficial)"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="encrypted-media; picture-in-picture"
+                  allowfullscreen></iframe>
+                <a class="song-link" href="https://open.spotify.com/search/Morat%20A%20d%C3%B3nde%20vamos" target="_blank" rel="noopener noreferrer">Escuchar en Spotify <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="playlist-footer"><span aria-hidden="true">♡</span> para escuchar juntitos</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-4" aria-labelledby="feelings-title" aria-hidden="true">
+        <div class="feelings-card">
+          <div class="flower-mark" aria-hidden="true">✿</div>
+          <p class="eyebrow">03 · algo que quería decirte</p>
+          <h2 id="feelings-title">Contigo, lo sencillo<br>se vuelve <span>especial</span></h2>
+          <p class="feelings-text">Me gustan nuestras conversaciones, las risas inesperadas y hasta esos ratitos en los que no hace falta decir nada. Gracias por ser tú y por hacer que tantos días normales se sientan como mis favoritos.</p>
+          <div class="signature"><span>Con todo mi cariño,</span><strong>alguien que te quiere mucho <span aria-hidden="true">♥</span></strong></div>
+          <div class="little-hearts" aria-hidden="true"><span>♡</span><span>♥</span><span>♡</span></div>
+        </div>
+      </section>
+
+      <section class="slide final-slide" id="slide-5" aria-labelledby="question-title" aria-hidden="true">
+        <div class="final-content">
+          <p class="eyebrow"><span aria-hidden="true">♡</span> y ahora, la pregunta más importante</p>
+          <div class="question-heart" aria-hidden="true">♥</div>
+          <h2 id="question-title">¿Quieres ser<br><span>mi novia?</span></h2>
+          <p class="final-note">Prometo seguir coleccionando contigo momentos bonitos.</p>
+          <div class="answer-actions">
+            <button class="button button-primary yes-button" id="yes-button" type="button">¡Sí, quiero! <span aria-hidden="true">♥</span></button>
+            <button class="button button-quiet" id="restart-button" type="button"><span aria-hidden="true">↺</span> Volver a ver la presentación</button>
+          </div>
+          <span class="final-sparkle sparkle-a" aria-hidden="true">✧</span>
+          <span class="final-sparkle sparkle-b" aria-hidden="true">✦</span>
+          <span class="final-sparkle sparkle-c" aria-hidden="true">♡</span>
+        </div>
+      </section>
+    </main>
+
+    <nav class="slide-navigation" aria-label="Navegación de la presentación">
+      <button class="button button-quiet nav-button" id="previous-button" type="button" disabled><span aria-hidden="true">←</span> Anterior</button>
+      <span class="nav-dots" aria-hidden="true"><i class="current"></i><i></i><i></i><i></i><i></i></span>
+      <button class="button button-primary nav-button" id="next-button" type="button">Siguiente <span aria-hidden="true">→</span></button>
+    </nav>
+    <footer class="page-footer">Un pequeño detalle, hecho con mucho <span aria-hidden="true">♥</span></footer>
+  </div>
+
+  <dialog class="photo-viewer" id="photo-viewer" aria-label="Foto ampliada">
+    <button class="photo-viewer-close" id="close-photo-viewer" type="button" aria-label="Cerrar foto ampliada">×</button>
+    <img id="photo-viewer-image" alt="">
+  </dialog>
+
+  <dialog class="celebration-dialog" id="celebration-dialog" aria-labelledby="celebration-title">
+    <div class="celebration-content">
+      <div class="celebration-emoji" aria-hidden="true">🥰</div>
+      <p class="eyebrow">¡este es el comienzo de algo precioso!</p>
+      <h2 id="celebration-title">¡Sabía que dirías<br><span>que sí!</span></h2>
+      <p>Me haces la persona más feliz. ¡A celebrar nuestro primer capítulo!</p>
+      <button class="button button-primary" id="close-celebration" type="button">¡Vamos a celebrarlo! <span aria-hidden="true">♥</span></button>
+    </div>
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  </dialog>
+</body>
+</html>
